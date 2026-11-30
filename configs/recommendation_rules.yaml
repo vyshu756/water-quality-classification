@@ -1,0 +1,8 @@
+version: 1
+disclaimer: Decision-support suggestions only; not a professional engineering treatment plan.
+class_actions:
+  Excellent: [Continue routine monitoring]
+  Good: [Continue routine monitoring and confirm trends]
+  Poor: [Increase sampling frequency and investigate contributing parameters]
+  Very Poor: [Prioritize confirmatory laboratory testing and source investigation]
+  Unsuitable: [Promptly seek accredited laboratory confirmation and responsible authority review]

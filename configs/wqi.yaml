@@ -1,0 +1,12 @@
+version: 1
+name: weighted-arithmetic-seven-parameter-WQI
+parameters:
+  included: [DO, pH, Conductivity, BOD, Nitrate, Fecal_Coliform, Total_Coliform]
+  excluded_model_control: [Temperature]
+  note: Dataset metadata does not include the exact published ideal values, limits, unit weights, or provenance used to create every WQI label. Formula-based numerical reconstruction is therefore not claimed.
+thresholds:
+  - {upper: 50, class: Excellent}
+  - {upper: 100, class: Good}
+  - {upper: 200, class: Poor}
+  - {upper: 300, class: Very Poor}
+  - {upper: .inf, class: Unsuitable}

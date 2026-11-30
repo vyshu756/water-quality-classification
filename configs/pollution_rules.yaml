@@ -1,0 +1,58 @@
+version: 1
+rules:
+  - id: organic_load
+    name: Organic pollution signal
+    conditions: {BOD_gt: 5, DO_lt: 5}
+    evidence: Elevated BOD together with low dissolved oxygen.
+    interpretation: Probable organic load signal; this is a qualitative, non-causal hypothesis.
+    limitation: Other environmental processes can produce this pattern.
+    actions: [Investigate upstream wastewater and organic discharge, Confirm with repeat laboratory sampling]
+  - id: elevated_bod
+    name: Elevated organic oxygen demand
+    conditions: {BOD_gt: 5}
+    evidence: Biochemical oxygen demand exceeds the configured screening threshold of 5 mg/L.
+    interpretation: Elevated BOD may indicate biodegradable organic loading.
+    limitation: BOD alone does not identify a source or establish a cause.
+    actions: [Investigate organic wastewater and discharge pathways, Confirm with repeat laboratory sampling]
+  - id: low_oxygen
+    name: Low dissolved oxygen signal
+    conditions: {DO_lt: 5}
+    evidence: Dissolved oxygen is below the configured screening threshold of 5 mg/L.
+    interpretation: Low dissolved oxygen may be associated with oxygen depletion, organic loading, stagnation, or other local conditions.
+    limitation: A single measurement cannot identify the mechanism.
+    actions: [Repeat dissolved oxygen measurements at different times, Investigate possible oxygen depletion and organic loading]
+  - id: microbial
+    name: Microbial contamination signal
+    conditions: {Fecal_Coliform_gt: 1000, Total_Coliform_gt: 5000}
+    evidence: Elevated fecal and total coliform measurements.
+    interpretation: Probable microbial or sewage contamination signal.
+    limitation: Does not identify a specific source or pathogen.
+    actions: [Confirm with accredited microbiological testing, Inspect sanitation and sewage pathways]
+  - id: nutrients
+    name: Nutrient loading signal
+    conditions: {Nitrate_gt: 5}
+    evidence: Elevated nitrate measurement.
+    interpretation: Probable nutrient-loading signal.
+    limitation: Dataset does not identify the nutrient source.
+    actions: [Confirm nitrate using laboratory analysis, Investigate agricultural and wastewater nutrient pathways]
+  - id: dissolved_ions
+    name: Dissolved-ion loading signal
+    conditions: {Conductivity_gt: 1000}
+    evidence: Conductivity is elevated relative to this dataset's common range.
+    interpretation: Possible elevated dissolved-ion loading.
+    limitation: Conductivity alone cannot establish the chemical constituents or source.
+    actions: [Measure major ions and total dissolved solids, Investigate upstream discharge and salinity context]
+  - id: acidic_conditions
+    name: Low pH signal
+    conditions: {pH_lt: 6.5}
+    evidence: pH is below 6.5, a configured screening threshold.
+    interpretation: Acidic conditions may be associated with acidic discharge or local geochemical conditions.
+    limitation: pH does not identify a discharge source; confirm with calibrated laboratory measurement.
+    actions: [Confirm pH with calibrated laboratory measurements, Investigate potential acidic discharge pathways]
+  - id: alkaline_conditions
+    name: High pH signal
+    conditions: {pH_gt: 8.5}
+    evidence: pH is above 8.5, a configured screening threshold.
+    interpretation: Alkaline conditions may be associated with alkaline discharge or local geochemical conditions.
+    limitation: pH does not identify a discharge source; confirm with calibrated laboratory measurement.
+    actions: [Confirm pH with calibrated laboratory measurements, Investigate potential alkaline discharge pathways]
