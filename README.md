@@ -15,6 +15,17 @@
 ![Water-themed application artwork](frontend/assets/water-hero.png)
 
 ---
+## 🚀 Live Demo
+
+Experience the Water Quality Classification application:
+
+<p align="center">
+  <a href="YOUR_STREAMLIT_APP_URL">
+    <img src="https://img.shields.io/badge/Live%20Demo-Launch%20Application-brightgreen?style=for-the-badge&logo=streamlit" alt="Live Demo">
+  </a>
+</p>
+
+Explore the interactive application to analyze water samples, predict water quality categories, understand model explanations, and examine prediction reliability.
 
 ## Table of Contents
 
