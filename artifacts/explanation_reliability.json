@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "selected_model": "WQ-DeepMLP",
+  "holdout_macro_f1": 0.5935744155638025,
+  "feature_order": [
+    "Temperature",
+    "DO",
+    "pH",
+    "Conductivity",
+    "BOD",
+    "Nitrate",
+    "Fecal_Coliform",
+    "Total_Coliform"
+  ],
+  "permutation_importance_macro_f1_drop": {
+    "Temperature": 0.010520643727153075,
+    "DO": 0.03599752107520197,
+    "pH": 0.037655838043248645,
+    "Conductivity": -0.0028541655686050347,
+    "BOD": 0.1406412732462061,
+    "Nitrate": 0.012560260491593792,
+    "Fecal_Coliform": 0.2531920972474399,
+    "Total_Coliform": 0.09364145048046756
+  },
+  "shap_global_plot": "artifacts\\plots\\shap_global.png",
+  "shap_local_waterfall": "artifacts\\plots\\shap_local_waterfall.png",
+  "attention_mean_weights": "Not applicable: selected model is WQ-DeepMLP.",
+  "shap_global_mean_abs": {
+    "Temperature": 0.022937866125110458,
+    "DO": 0.05831279502037694,
+    "pH": 0.049738915442727814,
+    "Conductivity": 0.008501127945634174,
+    "BOD": 0.026973182832216187,
+    "Nitrate": 0.03526137509842546,
+    "Fecal_Coliform": 0.0931866800535066,
+    "Total_Coliform": 0.036515001939596725
+  },
+  "shap_note": null,
+  "spearman_shap_vs_permutation": 0.6666666666666669,
+  "spearman_attention_vs_permutation": null,
+  "wqi_formula_audit": {
+    "included_parameters": [
+      "DO",
+      "pH",
+      "Conductivity",
+      "BOD",
+      "Nitrate",
+      "Fecal_Coliform",
+      "Total_Coliform"
+    ],
+    "temperature_control": "Temperature excluded from the configured seven-parameter formula; report its model importance as a negative-control observation.",
+    "numerical_formula_contributions": "Unavailable because source ideal values, permissible limits, subindex transforms, unit weights, and generation provenance were not provided."
+  },
+  "temperature_negative_control_permutation_importance": 0.010520643727153075,
+  "random_noise_negative_control": {
+    "permutation_importance_macro_f1_drop": 0.02668187297989817,
+    "base_macro_f1": 0.6069705513758081,
+    "trained_with_independent_random_feature": true
+  },
+  "stability": {
+    "retraining_seeds": [
+      42,
+      43,
+      44
+    ],
+    "top_k": 3,
+    "mean_top_k_overlap": 0.5555555555555555,
+    "mean_spearman_rank_correlation": 0.7460317460317462,
+    "project_defined_stability_score": 0.7142857142857144,
+    "interpretation": "Project-defined summary of top-3 overlap and rank agreement; not a universal standard."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "weighted_f1_difference_attnet_minus_deepmlp": 0.0018264346780029195,
+  "paired_bootstrap_95pct_ci_weighted_f1_difference": [
+    -0.036359813643210524,
+    0.03995198885158685
+  ],
+  "note": "Paired bootstrap uses identical held-out samples; this single split is exploratory, not a definitive superiority test."
+}

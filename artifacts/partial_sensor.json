@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Temperature",
+    "DO",
+    "pH",
+    "Conductivity"
+  ],
+  "temperature": 0.977901497428177,
+  "conformal_q": 0.8605893850326538,
+  "calibration_method": "temperature scaling and split conformal fitted on reserved calibration subset"
+}
