@@ -12,8 +12,6 @@
 
 > **Scope:** This project classifies historical, WQI-derived labels. It does not replace laboratory testing, regulatory assessment, or professional environmental judgment.
 
-## 🖥️ Application Dashboard
-
 <p align="center">
   <img src="frontend/screenshots/dashboard.png"
        alt="Water Quality Classification Dashboard"
