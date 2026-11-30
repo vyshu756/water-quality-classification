@@ -12,7 +12,13 @@
 
 > **Scope:** This project classifies historical, WQI-derived labels. It does not replace laboratory testing, regulatory assessment, or professional environmental judgment.
 
-![Water-themed application artwork](frontend/assets/water-hero.png)
+## 🖥️ Application Dashboard
+
+<p align="center">
+  <img src="frontend/screenshots/dashboard.png"
+       alt="Water Quality Classification Dashboard"
+       width="100%">
+</p>
 
 ---
 ## 🚀 Live Demo
